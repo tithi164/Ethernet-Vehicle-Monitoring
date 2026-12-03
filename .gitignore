@@ -1,0 +1,10 @@
+# Compiled executables
+src/vehicle_ecu
+src/dashboard_ecu
+
+# Screenshots
+screenshots/
+
+# Object files
+*.o
+*.out
